@@ -1,0 +1,119 @@
+/* --- Reset and base --- */
+* {
+    box-sizing: border-box;  /* width includes padding and border */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f6f8;
+}
+
+/* --- Header --- */
+header {
+    background-color: #0f2027;  /* dark navy */
+    color: #f1f1f1;
+    padding: 48px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;  /* bigger than the default h1 */
+    margin-bottom: 6px;
+}
+
+header p {
+    font-size: 1.1rem;
+}
+
+/* --- Navigation --- */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: #d8e3e7;
+    text-decoration: none;  /* no underline */
+    margin: 0 12px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #a0a0a0;  /* gray on hover */
+}
+
+/* --- Main content --- */
+main {
+    max-width: 900px;
+    margin: 40px auto;  /* auto left/right = centered */
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+section h2 {
+    font-size: 1.8rem;
+    color: #0f2027;
+    border-bottom: 3px solid #a0a0a0;  /* line under each heading */
+    padding-bottom: 6px;
+    margin-bottom: 16px;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* --- Project cards (Flexbox) --- */
+.project-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;  /* cards drop to the next line on small screens */
+}
+
+.project-grid article {
+    flex: 1;          /* equal width */
+    min-width: 250px;
+    background-color: white;
+    padding: 24px;
+    border: 1px solid #ddd;  /* border around each card */
+}
+
+.project-grid article h3 {
+    color: #0f2027;
+    margin-bottom: 8px;
+}
+
+/* --- Skills list --- */
+#skills ul {
+    padding-left: 20px;  /* indent the bullets */
+}
+
+/* --- Footer (matches the header) --- */
+footer {
+    background-color: #0f2027;
+    color: #f1f1f1;
+    text-align: center;
+    padding: 32px 20px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 6px;
+}
+
+footer a {
+    color: #a0a0a0;  /* link color */
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anthony | Portfolio</title>
+    <link rel="stylesheet" href="portfolio-styles.css">
+</head>
+<body>
+    <header>
+        <h1>Anthony</h1>
+        <p>Aspiring AI Engineer | Coding Temple</p>
+
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#projects">Projects</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I'm a student in Coding Temple's AI Software Engineering program, based in Huntington Beach, CA.
+               I like building practical things and I'm really into AI tools and workflows. Outside of class
+               I run a small homelab and tinker with Home Assistant, which is a big part of why I got into coding.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="project-grid">
+                <article>
+                    <h3>AI-Ready Task Manager API</h3>
+                    <p>A FastAPI backend with JWT login, SQLite storage through SQLAlchemy, per-user tasks,
+                       custom error handling, a background notification, and 15 pytest tests. It has a
+                       placeholder "AI suggestion" endpoint where a real model can plug in later.</p>
+                </article>
+
+                <article>
+                    <h3>API Explorer &amp; Design Doc</h3>
+                    <p>A Python script that calls JSONPlaceholder, PokéAPI, and Open-Meteo, handles errors,
+                       and prints a summary of every call, plus a full REST API design for a study tracker.</p>
+                </article>
+
+                <article>
+                    <h3>Data Processing Pipeline</h3>
+                    <p>An object-oriented pipeline that cleans a messy dataset with pandas, groups and
+                       summarizes the data, and makes charts with matplotlib.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Python (requests, pandas, matplotlib)</li>
+                <li>SQL &amp; SQLAlchemy</li>
+                <li>FastAPI &amp; REST API design</li>
+                <li>JWT authentication</li>
+                <li>Testing with pytest</li>
+                <li>Git &amp; GitHub</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:anthony@example.com">anthony@example.com</a></p>
+        <p>GitHub: <a href="https://github.com/anthonii7" target="_blank">github.com/anthonii7</a></p>
+        <p>&copy; 2026 Anthony</p>
+    </footer>
+</body>
+</html>
